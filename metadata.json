@@ -1,0 +1,6 @@
+{
+  "name": "CampusTap NFC Attendance",
+  "description": "NFC-powered student attendance management system with automatic daily tracking, card lifecycle management, and real-time reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
